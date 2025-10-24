@@ -10,6 +10,10 @@ urlpatterns = [
     path('dashboard/', views.dashboard, name='dashboard'),
     path('', views.entrevista_view, name='entrevista'),
     path('turnos/', views.turnos_view, name='turnos'),
+    path('pacientes/', views.paciente_list, name='pacientes_list'),
+    path('pacientes/nuevo/', views.paciente_create, name='pacientes_create'),
+    path('pacientes/editar/<int:pk>/', views.paciente_update, name='pacientes_update'),
+    path('pacientes/eliminar/<int:pk>/', views.paciente_delete, name='pacientes_delete'),
 ]
     
 
