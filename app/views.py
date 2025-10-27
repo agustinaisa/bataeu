@@ -28,10 +28,8 @@ def turnos_view(request):
 
 def paciente_list(request):
     pacientes = Pacientes.objects.all()
-    context = {
-        'pacientes': pacientes
-    }
-    return render(request, 'pacientes/pacientes_list.html', context)
+    return render(request, 'pacientes/pacientes_list.html', {'pacientes': pacientes})
+
 
 
 def paciente_create(request):
@@ -43,6 +41,7 @@ def paciente_create(request):
     else:
         form = PacienteForm()
     return render(request, 'pacientes/pacientes_form.html', {'form': form})
+
 
 def paciente_update(request, pk):
     paciente = get_object_or_404(Pacientes, pk=pk)

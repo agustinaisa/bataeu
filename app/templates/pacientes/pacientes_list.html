@@ -1,8 +1,10 @@
 {% extends 'dashboard.html' %} 
 {% block content %} 
+{% load static %}
+
     <h2>Lista de Pacientes</h2>
     
-
+<link rel="stylesheet" href="{% static 'app/css/pacientes.css' %}">
 <a href="{% url 'pacientes_create' %}">➕ Nuevo Paciente</a>
 
 <table border="1" cellpadding="5" cellspacing="0">

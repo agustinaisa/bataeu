@@ -1,0 +1,81 @@
+/* === Estilo para el formulario de pacientes === */
+body {
+  background: linear-gradient(180deg, #f3d9ff 0%, #f8e7ff 100%);
+  font-family: "Poppins", sans-serif;
+}
+
+.form-container {
+  max-width: 600px;
+  margin: 3rem auto;
+  background-color: white;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 2.5rem;
+  text-align: center;
+  border-top: 6px solid #b36bff;
+}
+
+.form-container h2 {
+  font-weight: 700;
+  color: #6a2ca1;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.form-container form {
+  text-align: left;
+}
+
+.form-container label {
+  font-weight: 600;
+  color: #4b1f74;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="date"],
+.form-container input[type="tel"],
+.form-container select {
+  width: 100%;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #d1aefc;
+  border-radius: 10px;
+  background-color: #faf5ff;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.form-container input:focus,
+.form-container select:focus {
+  border-color: #9b59b6;
+  background-color: #f3e7ff;
+}
+
+.btn-guardar {
+  background-color: #6a2ca1;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-guardar:hover {
+  background-color: #4b1f74;
+}
+
+.btn-cancelar {
+  background-color: transparent;
+  color: #6a2ca1;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 10px;
+  transition: color 0.2s ease;
+}
+
+.btn-cancelar:hover {
+  color: #4b1f74;
+}

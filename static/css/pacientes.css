@@ -1,0 +1,49 @@
+.patient-container {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.patient-title {
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #5b278a;
+}
+
+.patient-card {
+  background-color: #f7e6fa;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: none;
+  padding: 1rem;
+  border-radius: 1.5rem;
+}
+
+.patient-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(90, 40, 120, 0.3);
+}
+
+.patient-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.patient-name {
+  margin-top: 0.75rem;
+  margin-bottom: 0;
+  font-weight: 600;
+  color: #4b235f;
+}
+
+.btn-agregar {
+  background-color: #6a2ca1;
+  border: none;
+  color: white;
+  font-weight: 600;
+}
+
+.btn-agregar:hover {
+  background-color: #4b1f74;
+}
